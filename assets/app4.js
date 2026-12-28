@@ -1,0 +1,1 @@
+document.body.classList.remove('abrindo');document.getElementById('m').removeAttribute('aria-busy')
